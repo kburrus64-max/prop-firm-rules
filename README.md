@@ -1,5 +1,7 @@
 # prop-firm-rules: prop firm drawdown rules dataset + calculator (JS & Python)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kburrus64-max-prop-firm-rules-78856cce/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kburrus64-max-prop-firm-rules-78856cce)
+
 > **Free, sourced prop-firm drawdown rules for traders and AI agents: dataset, JS/Python calculator, REST API and a no-auth MCP server.**
 
 **MCP (Claude, Cursor, any MCP client), no key needed:**
